@@ -1,0 +1,14 @@
+{
+  "id": "f2f0b91a",
+  "name": "Iris Platform Validation",
+  "description": "validate frontend end-to-end flow",
+  "label_column": "species",
+  "problem_type": "classification",
+  "status": "draft",
+  "dataset_filename": null,
+  "dataset_path": null,
+  "notes": null,
+  "last_run": null,
+  "created_at": "2026-04-16T03:02:08.242956Z",
+  "updated_at": "2026-04-16T03:02:08.243246Z"
+}
